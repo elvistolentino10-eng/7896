@@ -1,0 +1,31 @@
+﻿Equipo_id,Tiempo_Falla_Real,Tiempo_Observado,Evento,Estado,Tipo de movimiento,Fecha de Instalacion
+JUK-01,744.4,744.4,1,Fallado,Por Mantenimiento,19/03/2024
+JUK-01,514.6,514.6,1,Fallado,Por Mantenimiento,20/10/2024
+JUK-01,331,331,1,Fallado,Por Falla,24/03/2025
+JUK-01,303.5,303.5,1,Fallado,Por Falla,12/07/2025
+JUK-01,54,54,1,Fallado,Por Falla,14/10/2025
+JUK-01,70.8,70.8,0,Operando,,10/12/2025
+JUK-02,152,152,1,Fallado,Por Mantenimiento,31/08/2024
+JUK-02,174.9,174.9,1,Fallado,Por Falla,24/12/2024
+JUK-02,339.8,339.8,1,Fallado,Por Mantenimiento,16/02/2025
+JUK-02,21,21,1,Fallado,Por Falla,3/06/2025
+JUK-02,243,243,1,Fallado,Por Falla,13/06/2025
+JUK-02,331,331,0,Operando,,13/09/2025
+JUK-03,123.1,123.1,1,Fallado,Por Mantenimiento,30/09/2024
+JUK-03,298,298,1,Fallado,Por Falla,31/10/2024
+JUK-03,388.2,388.2,1,Fallado,Por Falla,5/01/2025
+JUK-03,22.5,22.5,1,Fallado,Por Falla,8/05/2025
+JUK-03,104,104,1,Fallado,Por Falla,16/05/2025
+JUK-03,466,466,1,Fallado,Por Mantenimiento,13/06/2025
+JUK-03,74,74,1,Fallado,Por Falla,11/10/2025
+JUK-03,60,60,1,Fallado,Por Falla,8/11/2025
+JUK-03,186,186,1,Fallado,Por Mantenimiento,24/11/2025
+JUK-03,19,19,0,Operando,,10/01/2026
+JUK-04,574.4,574.4,1,Fallado,Por Mantenimiento,1/01/2024
+JUK-04,336.3,336.3,1,Fallado,Por Mantenimiento,16/11/2024
+JUK-04,342.6,342.6,1,Fallado,Por Falla,14/04/2025
+JUK-04,397.8,397.8,0,Operando,,22/08/2025
+RPK-03,703.1,703.1,1,Fallado,Por Mantenimiento,10/11/2023
+RPK-03,148.8,148.8,1,Fallado,Por Falla,7/01/2025
+RPK-03,101.6,101.6,1,Fallado,Por Falla,5/04/2025
+RPK-03,367.3,367.3,1,Fallado,Por Mantenimiento,8/05/2025
